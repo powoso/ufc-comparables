@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-fight-black: #0a0a0a;
+  --color-fight-dark: #141414;
+  --color-fight-card: #1a1a1a;
+  --color-fight-card-hover: #1f1f1f;
+  --color-fight-border: #2a2a2a;
+  --color-fight-gray: #8a8a8a;
+  --color-fight-light: #b0b0b0;
+  --color-ufc-red: #d20a0a;
+  --color-ufc-red-dark: #8b0000;
+  --color-ufc-red-glow: #ff1a1a;
+  --color-ufc-blue: #1e40af;
+  --color-ufc-blue-light: #3b82f6;
+  --color-ufc-gold: #c9a227;
+  --color-ufc-gold-light: #e8c84a;
+  --color-ufc-gold-dim: #8b7118;
+  --color-win-green: #22c55e;
+  --color-loss-red: #ef4444;
+  --color-draw-gray: #9ca3af;
+
+  --font-family-heading: 'Oswald', system-ui, sans-serif;
+  --font-family-body: 'Inter', system-ui, sans-serif;
+  --font-family-mono: 'JetBrains Mono', monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #0a0a0a;
+  color: #e5e5e5;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #0a0a0a; }
+::-webkit-scrollbar-thumb { background: #2a2a2a; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #3a3a3a; }
+
+@keyframes gold-pulse {
+  0%, 100% { box-shadow: 0 0 8px rgba(201, 162, 39, 0.3); }
+  50% { box-shadow: 0 0 20px rgba(201, 162, 39, 0.5); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes radar-draw {
+  from { stroke-dashoffset: 1000; }
+  to { stroke-dashoffset: 0; }
+}
